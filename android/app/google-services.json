@@ -1,0 +1,123 @@
+{
+  "project_info": {
+    "project_number": "499620182243",
+    "firebase_url": "https://auth-b404a-default-rtdb.firebaseio.com",
+    "project_id": "auth-b404a",
+    "storage_bucket": "auth-b404a.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:499620182243:android:367f35907a5374e487add6",
+        "android_client_info": {
+          "package_name": "com.chimertech.iherd"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "499620182243-49o2srn7f1fo6ttqf2dsj10fo0jl4j3c.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.chimertech.iherd",
+            "certificate_hash": "a0121d02da0c14254cd4655458d17b742ca5c22f"
+          }
+        },
+        {
+          "client_id": "499620182243-brd0gv3m5h9crbcf2djbhbi5rkm0q14t.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.chimertech.iherd",
+            "certificate_hash": "02e24f17fe951ea59722f5f79f65f4d9bac39349"
+          }
+        },
+        {
+          "client_id": "499620182243-kgro96e2e7631q4gr8rcmamjlhhbf6ho.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.chimertech.iherd",
+            "certificate_hash": "24dc897f5fb62c5b0fe5f98fbe6c394d91b64e4d"
+          }
+        },
+        {
+          "client_id": "499620182243-pk4fo57egp3dnt926qah7nt7438ribd8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.chimertech.iherd",
+            "certificate_hash": "8c5f636bead5ae43ed7049e85c314e9e9ed1812f"
+          }
+        },
+        {
+          "client_id": "499620182243-turnbiscn93feobrbcb1csenuvp3jp39.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.chimertech.iherd",
+            "certificate_hash": "ee1be94c44ee404ee9fcf7bc9d23e23ff7f61a74"
+          }
+        },
+        {
+          "client_id": "499620182243-27onhsmf20dmj8hdklkfuo02u6lcii1i.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAoQef8-60FZyY0HpYV2AZUoOy8Hq7OQxk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "499620182243-27onhsmf20dmj8hdklkfuo02u6lcii1i.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "499620182243-q5mq5f2ctcpoc376fvcardmjb0qd6dgo.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.farmerOnboardingCleanArchApp"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:499620182243:android:9b3683d415173a0b87add6",
+        "android_client_info": {
+          "package_name": "com.example.farmer_onboarding_clean_arch_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "499620182243-27onhsmf20dmj8hdklkfuo02u6lcii1i.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAoQef8-60FZyY0HpYV2AZUoOy8Hq7OQxk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "499620182243-27onhsmf20dmj8hdklkfuo02u6lcii1i.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "499620182243-q5mq5f2ctcpoc376fvcardmjb0qd6dgo.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.farmerOnboardingCleanArchApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
